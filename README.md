@@ -1,6 +1,6 @@
 
 <div align="center">
-  <h1>👋 Olá! Eu sou o Eduardo Matos</h1>
+  <h1>👋 Olá! Prazer, meu nome é Eduardo Matos!</h1>
   <h3>💻 Full Stack Developer | Node.js • React • TypeScript</h3>
   <p>
     Desenvolvedor focado na criação de aplicações web,
